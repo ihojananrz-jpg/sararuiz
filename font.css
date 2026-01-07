@@ -1,0 +1,81 @@
+.subT{
+    font-family:"Montserrat Alternates", sans-serif;
+    font-weight: bold;
+    text-align: center;
+    margin: 3rem;
+    background-color: #0097CE;
+    border-radius: 10px;
+    color: white;
+}
+
+.subTOfer, .subInfra, .subTTaller, .subTAct{
+    font-family:"Montserrat Alternates", sans-serif;
+    font-weight: bold; 
+    background-color: #000066;
+    border-radius: 10px;
+    color: white; 
+    padding: 5px;
+    margin-top: 2rem;
+}
+
+.contenido{
+    text-align: justify;
+    font-family: "Lexend", sans-serif;
+    font-weight: 300;
+    font-size: large;
+}
+
+.card-title{
+    font-family:"Montserrat Alternates", sans-serif;
+    font-size: medium;
+    font-weight: bold;
+    text-align: center;
+}
+
+.títulos{
+    text-align: center;
+    font-weight: bold;
+    margin: 3rem;
+    background-color:  #0B3449;
+    border-radius: 10px;
+    color: white;
+    font-size: xx-large;
+}
+.frase{
+    text-align: center;
+    font-size: x-large;
+    color: #000066;
+    font-weight: bold;
+}
+.titulos2{
+    text-align: center;
+    font-size: medium;
+    color: #ffffff;
+    font-weight: bold;
+}
+.principal{
+    font-family: "Dancing Script";
+    font-weight: bold;
+}
+.txtprin{
+    text-align: justify;
+}
+.ali{
+    text-align: center;
+}
+.títulos3{
+    text-align: center;
+    font-weight: bold;
+    background-color:  #0B3449;
+    border-radius: 10px;
+    color: white;
+    font-size: xx-large;
+    margin-top: 3rem;
+}
+.sub2{
+    text-align: center;
+    font-weight: bold;
+    background-color:  #0B3449;
+    color: white;
+    font-size: large;
+}

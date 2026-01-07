@@ -1,0 +1,159 @@
+.portada, .portada-act{
+    background-image: url(portada2.jpg);
+    background-position: bottom;
+    color: white;
+}
+.btninicio{
+    background-color: rgb(160, 0, 35);
+    text-decoration: none;
+    text-align: center;
+    font-size: small;
+    font-weight: bold;
+    color: white;
+    border-radius: 5px;
+    padding: 7px;
+}
+.btninicio:hover{
+    background-color: white;
+    color: rgb(160, 0, 35);
+}
+.imgflotante{
+    width: 100%;
+    display: block;
+    margin: 20px auto;
+}
+@media (min-width: 768px){
+    .imgflotante{
+        float: left;
+        width: 40%;
+        margin: 0 20px 0 0;
+    }
+}
+
+
+.img-box p{
+    text-align: justify;
+}
+.img-box img{
+    border-radius: 10px;
+    width: 90%;
+    height: 50%;
+}
+.linkOfer{
+    font-weight: bold;
+    color: #000066;
+}
+.linkOfer:hover{
+    font-size: large;
+}
+
+
+.infra-card {
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: transform .3s ease;
+}
+.infra-card:hover {
+    transform: scale(1.03);
+}    
+.infra-img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+.card {
+    transition: transform 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+.r_s{
+    max-height: 80px;
+}
+.área{
+    color:  rgb(160, 0, 35);
+}
+.qr{
+    max-height: 150px;
+}
+.tel_cor{
+    text-align: center;
+}   
+.sub{
+    font-size: 20px;
+    font-family: Monserrat Alternates, sans-serif;
+}
+.imp{
+    color: #7FA5F9;
+    font-family: "Lexend", sans-serif;
+}
+.carta{
+    width: 240px;
+    height: 160px;
+}
+.btn_no{
+    background-color:  rgb(160, 0, 35);
+    color: white;
+}
+.Objetivo{
+    text-align: justify;
+}
+.sustentable{
+    height: 400px;
+    overflow: hidden;
+    width: 75%;
+}
+.info{
+    width: 75%;
+    margin-bottom: 50px;
+}
+
+.btn_obj{
+    background-color: #E6D9A4;
+}
+.btn_ma{
+    background-color: #C5D7B3;
+}
+.remembers{
+    height: 520px;
+    width: 90%;
+}
+.carousel-caption{
+    top: 10%;
+    color: black;
+    font-weight: bold;
+}
+.imgprin{
+    max-height: 300px;
+}
+td{
+    padding-left: 15px;
+    padding-right: 15px;
+}
+table{
+    font-weight:300;
+}
+.cajas{
+    background-color: #CCFFFF ;
+    overflow: auto;
+    width: 80%;
+}
+caption{
+    caption-side: top;
+    font-weight:300;
+}
+.viñeta{
+    list-style-position: inside;
+    padding-left: 1;
+
+}
